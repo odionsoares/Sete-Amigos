@@ -1,6 +1,6 @@
 import { Product, FaqItem, Step } from './types';
 
-export const EXTERNAL_SYSTEM_URL = "https://sistema.seteamigos.com.br/cadastro";
+export const EXTERNAL_SYSTEM_URL = "https://escritorio.seteamigos.com.br/login";
 
 // Imagens de demonstração para produtos eletrônicos
 const IPHONE_IMAGE = "https://images.unsplash.com/photo-1696446701796-da61225697cc?q=80&w=800&auto=format&fit=crop";
@@ -46,8 +46,8 @@ export const PRODUCTS: Product[] = [
     id: '16-128',
     name: 'iPhone 16 – 128GB',
     category: 'Smartphones',
-    marketPrice: 5500,
-    ourPrice: 1599.90,
+    marketPrice: 4700,
+    ourPrice: 1499.90,
     image: "https://i.imgur.com/YYlkD5b.jpeg",
     features: ['Controle de Câmera', 'Chip A18', 'Apple Intelligence']
   },
@@ -86,8 +86,8 @@ export const PRODUCTS: Product[] = [
     id: '17pm-256',
     name: 'iPhone 17 Pro Max – 256GB',
     category: 'Smartphones',
-    marketPrice: 12500,
-    ourPrice: 3499.90,
+    marketPrice: 10500,
+    ourPrice: 2999.90,
     image: "https://i.imgur.com/PqCDl7c.png",
     features: ['Próxima Geração Pro', 'Titanium Design', 'Zoom Óptico Avançado']
   },

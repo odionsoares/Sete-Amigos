@@ -73,26 +73,6 @@ const TestimonialsSection: React.FC = () => {
           ))}
         </div>
 
-        {/* Unboxing Gallery Preview */}
-        <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-4">
-           {[1, 2, 3, 4].map((i) => (
-             <motion.div 
-               key={i}
-               whileHover={{ scale: 1.05 }}
-               className="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer"
-             >
-               <img 
-                 src={`https://picsum.photos/seed/unboxing${i}/600/600`} 
-                 alt="Unboxing" 
-                 className="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity"
-                 referrerPolicy="no-referrer"
-               />
-               <div className="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-transparent transition-all">
-                  <PlayCircle className="text-white w-12 h-12 opacity-80 group-hover:scale-125 transition-transform" />
-               </div>
-             </motion.div>
-           ))}
-        </div>
       </div>
     </section>
   );

@@ -50,7 +50,7 @@ const Footer: React.FC = () => {
                 <div className="w-8 h-8 rounded-full bg-brand-card flex items-center justify-center text-brand-primary">
                   <Mail size={16} />
                 </div>
-                <span>contato@seteamigos.com.br</span>
+                <span>suporte@seteamigos.com.br</span>
               </li>
               <li className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-brand-card flex items-center justify-center text-brand-primary">
