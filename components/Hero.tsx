@@ -52,7 +52,7 @@ const Hero: React.FC = () => {
           <a 
             href={EXTERNAL_SYSTEM_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="w-full sm:w-auto px-12 py-5 cta-gradient text-white text-xl font-bold rounded-full shadow-[0_0_30px_rgba(59,130,246,0.4)] flex items-center justify-center gap-3 transform hover:scale-105 transition-all"
           >
             Quero Participar

@@ -195,11 +195,11 @@ export const FAQS: FaqItem[] = [
   },
   {
     question: "O que acontece se eu não completar as 7 indicações?",
-    answer: "Você tem o prazo máximo de 12 meses para completar seu grupo. Caso não consiga atingir o objetivo nesse período, a plataforma garante uma política de devolução ou crédito proporcional, conforme estabelecido detalhadamente em nosso regulamento interno."
+    answer: "Você tem o prazo máximo de 12 meses para completar seu grupo. Caso não consiga atingir o objetivo nesse período, a plataforma aciona automaticamente a garantia Safeguard: Reembolso Integral do valor aportado, atualizado pela poupança, que pode ser pago em até 12 parcelas."
   },
   {
     question: "Quanto tempo tenho?",
-    answer: "O prazo máximo contratual para a formação do grupo é de 12 meses. Existe uma política de devolução clara caso o grupo não seja formado neste período, garantindo total segurança ao seu investimento conforme o regulamento da plataforma."
+    answer: "O prazo máximo de vigência do contrato é de 12 meses. Nesse período, a adesão é irrevogável. Se após 12 meses a meta não for alcançada, você recebe 100% do seu capital de volta graças à nossa política de Reembolso Garantido."
   },
   {
     question: "Como funcionam as comissões?",

@@ -54,7 +54,7 @@ const SpotlightSection: React.FC = () => {
               <a 
                 href={EXTERNAL_SYSTEM_URL}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="px-10 py-4 bg-white text-black font-bold rounded-full hover:bg-brand-primary hover:text-white transition-all flex items-center justify-center gap-2 group"
               >
                 Garantir o Meu

@@ -134,7 +134,7 @@ const Catalog: React.FC = () => {
                     <a 
                       href={EXTERNAL_SYSTEM_URL}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="w-full py-2.5 rounded-lg bg-brand-card border border-brand-gray text-white text-sm font-semibold hover:bg-brand-primary hover:border-brand-primary transition-all text-center flex items-center justify-center gap-2 group-hover:bg-brand-primary group-hover:border-brand-primary"
                     >
                       Escolher
